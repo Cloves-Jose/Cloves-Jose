@@ -1,21 +1,27 @@
-<p align="center">
-  <img src="https://github.com/Cloves-Jose/Cloves-Jose/blob/main/picture/arte.jpg" width="550" title="hover text">
-</p>
+**Português** · [English](https://github.com/Cloves-Jose/Cloves-Jose/blob/main/README.en.md)
 
-### Olá! eu sou Cloves 👋
+# Olá, eu sou Cloves Duarte Silva 👋
 
-- 📫 contate-me pelo email: clovesjsilva8@gmail.com
+Sou desenvolvedor de software sênior no Brasil. Trabalho principalmente com front-end web e mobile, e também com back-end. Gosto de entender como as coisas funcionam por baixo dos frameworks.
 
-<div>
-  <a href="https://github.com/Cloves-Jose">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Cloves-Jose&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cloves-Jose&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Cloves-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Cloves-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Cloves-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Cloves-JAVA" height="30" width="40" src="https://raw.github.com/devicons/devicon/master/icons/java/java-original-wordmark.svg">
-</div>
+## Projeto em destaque
 
+### [frevo](https://github.com/Cloves-Jose/frevo)
+
+Servidor HTTP e reverse proxy escrito do zero em TypeScript, a partir de sockets TCP, sem frameworks e sem o módulo `http` do Node.js.
+
+- Parsing de HTTP/1.1 com base na RFC 9112
+- Balanceamento de carga, health checks e rate limiting
+- Simulação de lentidão e falhas para testar como os clientes reagem
+- Painel em React para acompanhar o tráfego
+
+## Tecnologias
+
+- **Front-end web:** React, Angular, Vue, TypeScript
+- **Mobile:** React Native
+- **Back-end:** Node.js
+- **Ferramentas:** Docker, Git
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/cloves-duarte-silva/) · [E-mail](mailto:clovesjsilva8@gmail.com)
