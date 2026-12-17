@@ -1,6 +1,6 @@
 **Português** · [English](https://github.com/Cloves-Jose/Cloves-Jose/blob/main/README.en.md)
 
-# Olá, eu sou Cloves Duarte Silva 👋
+# Olá, eu sou Cloves José Duarte Silva 👋
 
 Sou desenvolvedor de software sênior no Brasil. Trabalho principalmente com front-end web e mobile, e também com back-end. Gosto de entender como as coisas funcionam por baixo dos frameworks.
 
