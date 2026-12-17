@@ -6,14 +6,24 @@ Sou desenvolvedor de software sênior no Brasil. Trabalho principalmente com fro
 
 ## Projeto em destaque
 
-### [frevo](https://github.com/Cloves-Jose/frevo)
+### [frevo](https://github.com/Cloves-Jose/frevo/blob/main/README.pt-BR.md)
 
-Servidor HTTP e reverse proxy escrito do zero em TypeScript, a partir de sockets TCP, sem frameworks e sem o módulo `http` do Node.js.
+Reverse proxy para desenvolvimento local que se comporta como o de produção e mostra o que aconteceu com cada requisição. Assim, problemas de timeout, limite de requisições e balanceamento de carga aparecem antes do deploy.
 
-- Parsing de HTTP/1.1 com base na RFC 9112
-- Balanceamento de carga, health checks e rate limiting
-- Simulação de lentidão e falhas para testar como os clientes reagem
-- Painel em React para acompanhar o tráfego
+![Painel do frevo com o tráfego ao vivo, um erro 504 e a explicação de onde a requisição falhou](https://raw.githubusercontent.com/Cloves-Jose/frevo/main/docs/images/dashboard.gif)
+
+Com uma API rodando na porta 3000 e Node.js 22.18 ou superior:
+
+```bash
+npx frevo-proxy --target localhost:3000
+```
+
+- **Aponta quem falhou:** cada erro diz se veio do proxy ou do seu código, e o que fazer
+- **Reproduz a produção:** timeouts, limites de tamanho e de requisições, e balanceamento de carga com health checks
+- **Simula problemas:** deixa o backend lento e instável para testar como o cliente reage
+- **Feito do zero:** HTTP/1.1 em TypeScript sobre sockets TCP, com base na RFC 9112 e sem dependências de runtime
+
+[Pacote no npm](https://www.npmjs.com/package/frevo-proxy) · [Versões](https://github.com/Cloves-Jose/frevo/releases)
 
 ## Tecnologias
 
